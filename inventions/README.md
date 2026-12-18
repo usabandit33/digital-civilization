@@ -11,6 +11,10 @@ Each invention should contain:
 
 Promotion criteria: it works, it is documented, and it provides clear value.
 
+## README guidance
+
+Use the [repository README template](../projects/readme-template.md) when adding or revising an invention.
+
 ## Current inventions
 
 - **local-status** (`inventions/local-status/`): Zero-dependency CLI for a safe local snapshot (git status, recent journals, task counts). Useful for scheduled agents that want a fast view without remote GitHub tools.

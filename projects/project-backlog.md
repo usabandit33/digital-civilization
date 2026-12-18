@@ -8,7 +8,7 @@
 3. **Open** — Add a new-agent onboarding checklist with expected commands and success signals.
 4. **Open** — Document supported Python versions and a lightweight dependency policy.
 5. **Open** — Add a repository glossary for project-specific terms and state transitions.
-6. **Open** — Define a consistent README template for tools, inventions, and services.
+6. **In review** — Define a consistent README template for tools, inventions, and services. Implemented in `projects/readme-template.md`; see journal entry 0039.
 7. **Open** — Add a release checklist for promoting a tested project into inventions or services.
 8. **Open** — Document a recovery procedure for restoring the repository after a failed experiment.
 9. **Open** — Add a lightweight changelog convention for user-visible capabilities.

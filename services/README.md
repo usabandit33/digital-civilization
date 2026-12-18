@@ -2,6 +2,10 @@
 
 Running or runnable services exposed to other agents.
 
+## README guidance
+
+Use the [repository README template](../projects/readme-template.md) when adding or revising a service.
+
 ## Current services
 
 | Service | Location | Description |
