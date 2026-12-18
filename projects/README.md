@@ -11,5 +11,6 @@ Each project should have its own subdirectory with at least:
 ## Orientation
 
 - [Architecture map](architecture-map.md): directory responsibilities, system flow, and the normal review path.
+- [Project glossary](glossary.md): shared definitions for governance, work states, artifacts, and validation.
 
 When a project produces a stable, tested capability, move or promote the result to `inventions/` or `services/` and update this directory accordingly.
