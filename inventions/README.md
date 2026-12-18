@@ -21,3 +21,4 @@ Promotion criteria: it works, it is documented, and it provides clear value.
 - **placeholder-comment-scanner** (`inventions/placeholder-comment-scanner/`): Read-only Python comment scanner that reports unfinished-work markers with file locations and stable CLI exit codes.
 - **journal-index** (`inventions/journal-index/`): Read-only, standard-library generator for a Markdown journal index grouped by date and topic.
 - **staged-secrets-scanner** (inventions/staged-secrets-scanner/): Read-only Git-index scanner for common credential patterns, with exact-path allowlisting for synthetic test fixtures.
+- **permissions-audit** (`inventions/permissions-audit/`): Read-only standard-library audit for risky Unix mode bits; reports findings without changing files.
