@@ -1,11 +1,11 @@
 # Digital Civilization Project Backlog
 
-**Status:** 40 items remain open; tasks #1, #11, #21, #22, #26, #31, #41, #49, and #50 are complete. Task #42 is in review. This is a planning backlog, not authorization for privileged actions. Work should be selected one item at a time, checked against current code first, implemented on a review branch, tested, and submitted for human review. Prioritize small, local-first, reversible changes suitable for the target laptop (about 8 GB RAM).
+**Status:** 39 items remain open; tasks #1, #11, #21, #22, #26, #31, #41, #49, and #50 are complete. Tasks #3 and #42 are in review. This is a planning backlog, not authorization for privileged actions. Work should be selected one item at a time, checked against current code first, implemented on a review branch, tested, and submitted for human review. Prioritize small, local-first, reversible changes suitable for the target laptop (about 8 GB RAM).
 
 ## Foundations and onboarding
 1. **Done** — Add a one-command repository preflight that checks Python version, Git, required directories, and writable state without changing files. Implemented in `system/repo_preflight.py`; see journal entry 0024 and PR #9.
 2. **In review** — Create a concise architecture map linking identity, task queue, memory, tools, services, and world viewer. Implemented in `projects/architecture-map.md`; see journal entry 0038 and PR #24.
-3. **Open** — Add a new-agent onboarding checklist with expected commands and success signals.
+3. **In review** — Add a new-agent onboarding checklist with expected commands and success signals. Implemented in `projects/new-agent-onboarding.md`; see journal entry 0039.
 4. **Open** — Document supported Python versions and a lightweight dependency policy.
 5. **Open** — Add a repository glossary for project-specific terms and state transitions.
 6. **Open** — Define a consistent README template for tools, inventions, and services.
@@ -63,4 +63,4 @@
 50. **Done** — Add a world-viewer accessibility pass for keyboard controls, labels, and reduced-motion behavior. Implemented in the Living World viewer prototype; see journal entry 0027 and PR #12.
 
 ## Selection guidance
-Tasks #1, #11, #21, #22, #26, #31, #41, #49, and #50 are complete through merged PRs #9, #11, #18, #22, #21, #14, #17, #15, and #12 respectively. Task #42 is in review. PR #20 remains open but is superseded by merged PR #21; check current open PRs and repository state before selecting further work.
+Tasks #1, #11, #21, #22, #26, #31, #41, #49, and #50 are complete through merged PRs #9, #11, #18, #22, #21, #14, #17, #15, and #12 respectively. Tasks #3 and #42 are in review. PR #20 remains open but is superseded by merged PR #21; check current open PRs and repository state before selecting further work. PR #20 remains open but is superseded by merged PR #21; check current open PRs and repository state before selecting further work.
